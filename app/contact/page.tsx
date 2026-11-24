@@ -1,17 +1,22 @@
 import type { Metadata } from "next";
 import { PageIntro } from "@/components/page-intro";
 
-export const metadata: Metadata = { title: "Contact", description: "Get in touch with People Spirit." };
+export const metadata: Metadata = {
+  title: "Contact",
+  description: "Contact Peoplespirit in Kolkata about customer support, back-office operations, or a focused pilot engagement.",
+};
 
 export default function ContactPage() {
   return (
     <>
-      <PageIntro eyebrow="Contact" title="Let’s start a conversation." description="Share your contact details here so visitors have a clear way to reach you." />
+      <PageIntro eyebrow="Contact" title="Let’s start a conversation." description="Tell us about the customer support or back-office work you want to improve." />
       <section className="container content-grid" aria-labelledby="contact-details">
-        <h2 id="contact-details">Get in touch</h2>
+        <h2 id="contact-details">Contact Peoplespirit</h2>
         <div className="content-copy">
-          <p>Add your business email, phone number, location, and social links here when they are ready.</p>
-          <p>You can add a contact form later once you choose where submissions should be sent.</p>
+          <p>Email us to discuss your goals, current workflows, and the scope of a possible pilot.</p>
+          <p><strong>Email:</strong> <a className="text-link" href="mailto:connect@peoplespirit.in">connect@peoplespirit.in</a></p>
+          <p><strong>Headquarters:</strong> Kolkata, India</p>
+          <a className="button button-primary" href="mailto:connect@peoplespirit.in?subject=Let%27s%20talk%20about%20a%20pilot">Start a conversation <span aria-hidden="true">↗</span></a>
         </div>
       </section>
     </>

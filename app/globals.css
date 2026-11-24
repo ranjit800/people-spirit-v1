@@ -45,21 +45,28 @@ p { color: var(--muted); line-height: 1.6; }
 .content-copy { max-width: 690px; }
 .content-copy p { font-size: 1.05rem; }
 .text-link { display: inline-flex; align-items: center; gap: .7rem; padding-block: .5rem; border-bottom: 1px solid var(--foreground); font-size: .9rem; font-weight: 700; }
-.placeholder-list { display: grid; gap: 1rem; }
-.placeholder-item { padding: 1.5rem 0; border-bottom: 1px solid var(--line); }
-.placeholder-item:first-child { padding-top: 0; }
-.placeholder-item span { display: block; margin-bottom: .7rem; color: var(--accent); font-size: .75rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
-.placeholder-item h3 { margin-bottom: .5rem; font-size: 1.5rem; }
-.placeholder-item p { margin-bottom: 0; }
+.service-list { display: grid; gap: 1rem; }
+.service-item { padding: 1.5rem 0; border-bottom: 1px solid var(--line); }
+.service-item:first-child { padding-top: 0; }
+.service-item span { display: block; margin-bottom: .7rem; color: var(--accent); font-size: .75rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
+.service-item h3 { margin-bottom: .5rem; font-size: 1.5rem; }
+.service-item p { margin-bottom: 0; }
 .section { padding-block: clamp(4.5rem, 8vw, 7rem); }
 .contact-panel { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 2rem; padding: 2.5rem; border-radius: 12px; background: var(--soft); }
 .contact-panel h2 { max-width: 560px; margin-bottom: .6rem; font-size: clamp(2.2rem, 4vw, 3.75rem); }
 .contact-panel p { margin-bottom: 0; }
 .button { display: inline-flex; align-items: center; justify-content: center; gap: 1.8rem; padding: 1rem 1.35rem; border-radius: 999px; font-size: .9rem; font-weight: 700; }
 .button-primary { background: var(--foreground); color: var(--background); }
+.mobile-card-carousel .swiper { padding: 6px 4px 38px; }
+.mobile-card-fallback { padding: 6px 4px 38px; }
+.mobile-card-carousel .swiper-pagination { bottom: 0; }
+.mobile-card-carousel .swiper-pagination-bullet { width: 9px; height: 9px; background: #7b9aa2; opacity: .5; }
+.mobile-card-carousel .swiper-pagination-bullet-active { background: var(--accent); opacity: 1; }
+.mobile-card-carousel .swiper-pagination-bullet:focus-visible { outline: 2px solid var(--foreground); outline-offset: 3px; }
 
 @media (max-width: 760px) {
   .content-grid { grid-template-columns: 1fr; }
+  .desktop-card-grid, .desktop-testimonial-controls, .desktop-testimonial-carousel { display: none; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }

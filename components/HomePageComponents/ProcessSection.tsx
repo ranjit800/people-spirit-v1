@@ -1,5 +1,20 @@
 import { processSteps } from "./content";
 import { HomeReveal } from "@/components/home-reveal";
+import { MobileCardCarousel } from "./MobileCardCarousel";
+
+function ProcessCard({ step, index }: { step: (typeof processSteps)[number]; index: number }) {
+  return (
+    <article className={`flex aspect-square flex-col items-center justify-center rounded-3xl p-[26px] text-center text-[#303634] max-[760px]:aspect-auto max-[760px]:min-h-[240px] ${index % 2 ? "bg-[#a9ce69]" : "bg-[#70b9dc]"}`}>
+      <span className={`mb-[26px] grid h-[68px] w-[68px] shrink-0 place-items-center rounded-full bg-white text-3xl font-extrabold ${index % 2 ? "text-[#a9ce69]" : "text-[#70b9dc]"}`}>
+        {index + 1}
+      </span>
+      <h3 className="mb-2 text-[1.05rem] font-bold">{step.title}</h3>
+      <p className="m-0 max-w-[310px] text-[.8rem] leading-[1.5] text-[#405159]">
+        {step.description}
+      </p>
+    </article>
+  );
+}
 
 export function ProcessSection() {
   return (
@@ -23,25 +38,17 @@ export function ProcessSection() {
           </p>
         </HomeReveal>
 
-        <div className="grid grid-cols-4 gap-[30px] max-[1000px]:grid-cols-2 max-[560px]:grid-cols-1">
+        <div className="desktop-card-grid grid grid-cols-4 gap-[30px] max-[1000px]:grid-cols-2">
           {processSteps.map((step, index) => (
             <HomeReveal delay={index * 0.08} key={step.title}>
-              <article
-                className={`flex aspect-square flex-col items-center justify-center rounded-3xl p-[26px] text-center text-[#303634] max-[560px]:aspect-auto max-[560px]:min-h-[220px] ${index % 2 ? "bg-[#a9ce69]" : "bg-[#70b9dc]"}`}
-              >
-              <span
-                className={`mb-[26px] grid h-[68px] w-[68px] shrink-0 place-items-center rounded-full bg-white text-3xl font-extrabold ${index % 2 ? "text-[#a9ce69]" : "text-[#70b9dc]"}`}
-              >
-                {index + 1}
-              </span>
-              <h3 className="mb-2 text-[1.05rem] font-bold">{step.title}</h3>
-              <p className="m-0 max-w-[310px] text-[.8rem] leading-[1.5] text-[#405159]">
-                {step.description}
-              </p>
-              </article>
+              <ProcessCard step={step} index={index} />
             </HomeReveal>
           ))}
         </div>
+        <MobileCardCarousel
+          label="How our process works"
+          slides={processSteps.map((step, index) => <ProcessCard step={step} index={index} key={step.title} />)}
+        />
       </div>
     </section>
   );

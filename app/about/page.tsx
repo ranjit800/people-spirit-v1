@@ -2,17 +2,20 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { PageIntro } from "@/components/page-intro";
 
-export const metadata: Metadata = { title: "About", description: "Learn about People Spirit." };
+export const metadata: Metadata = {
+  title: "About",
+  description: "Meet Peoplespirit, a customer experience and BPO partner in Kolkata offering trained teams, measurable SLAs, and AI-assisted workflows.",
+};
 
 export default function AboutPage() {
   return (
     <>
-      <PageIntro eyebrow="About us" title="The story behind People Spirit." description="Use this page to introduce who you are, what you believe in, and why your work matters." />
-      <section className="container content-grid" aria-labelledby="about-story">
-        <h2 id="about-story">Our story</h2>
+      <PageIntro eyebrow="About us" title="People make processes work." description="Peoplespirit is a customer-first BPO and customer experience partner based in Kolkata, India." />
+      <section className="container content-grid" aria-labelledby="about-approach">
+        <h2 id="about-approach">Our approach</h2>
         <div className="content-copy">
-          <p>Add your background and the purpose behind People Spirit here. A short, specific story will help visitors understand what makes your work distinct.</p>
-          <p>Then introduce your team, values, or approach in the sections that matter most to your audience.</p>
+          <p>We help growing businesses run dependable customer support and back-office operations without building every capability in-house. Our teams work with your tools, workflows, and standards.</p>
+          <p>Each engagement starts with a clear scope, training plan, and measurable service levels. We combine human support with AI-assisted workflows, transparent quality checks, and reporting you can use to improve.</p>
           <Link className="text-link" href="/contact">Get in touch <span aria-hidden="true">→</span></Link>
         </div>
       </section>
