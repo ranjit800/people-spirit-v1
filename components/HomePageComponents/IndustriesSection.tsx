@@ -1,5 +1,6 @@
 import { industries } from "./content";
 import { HomeReveal } from "@/components/home-reveal";
+import { ActionLink } from "./ActionLink";
 import { MobileCardCarousel } from "./MobileCardCarousel";
 
 type IndustryIconName = (typeof industries)[number]["icon"];
@@ -51,6 +52,7 @@ export function IndustriesSection() {
           label="Industries we support"
           slides={industries.map((item, index) => <IndustryCard item={item} index={index} key={item.title} />)}
         />
+        <div className="mt-12 text-center"><ActionLink href="/industries">Explore All Industries</ActionLink></div>
       </div>
     </section>
   );
