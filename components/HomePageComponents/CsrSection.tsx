@@ -18,7 +18,7 @@ export function CsrSection() {
       className="pt-20 pb-[115px] max-[800px]:pb-20 max-[560px]:pb-16"
       aria-labelledby="csr-title"
     >
-      <div className="container px-[clamp(12px,1vw,16px)]">
+      <div className="container">
         <HomeReveal>
         <span className="mb-3 inline-block rounded-full bg-[#eff4e6] px-3 py-1.5 text-xs font-extrabold tracking-[.06em] text-[#53605c] uppercase">
           Corporate Social Responsibility
